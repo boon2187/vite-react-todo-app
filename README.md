@@ -31,7 +31,7 @@ React の勉強用に YouTube を見て作ったアプリを元に、
 
 ### テスト / Lint / Format
 
-- **Jest 29** + `jest-environment-jsdom` + Testing Library (`@testing-library/react`, `user-event`, `jest-dom`)
+- **Jest 30** + `jest-environment-jsdom` + Testing Library (`@testing-library/react`, `user-event`, `jest-dom`)
 - **ESLint 9** (flat config) — `typescript-eslint`, `eslint-plugin-react`, `react-hooks` v7, `jsx-a11y`, `react-refresh`
 - **Prettier 3** + `eslint-config-prettier`
 
